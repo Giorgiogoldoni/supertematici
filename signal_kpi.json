@@ -1,57 +1,57 @@
 {
-  "generato": "2026-11-21T15:02:56.454450",
+  "generato": "2026-11-28T15:55:56.523018",
   "horizon_days": 5,
   "success_target_pct": 3.0,
   "baseline": {
-    "n": 175395,
+    "n": 176131,
     "win_rate_pct": 17.7,
-    "mean_return_pct": 0.239
+    "mean_return_pct": 0.227
   },
   "segnali": {
     "rimbalzo": {
       "label": "Rimbalzo",
-      "n": 1019,
+      "n": 1022,
       "win_rate_pct": 28.9,
-      "mean_return_pct": 0.79,
-      "median_return_pct": 1.084,
+      "mean_return_pct": 0.773,
+      "median_return_pct": 1.065,
       "vs_baseline_win_rate_pp": 11.2,
-      "vs_baseline_mean_return_pp": 0.551
+      "vs_baseline_mean_return_pp": 0.546
     },
     "pre_signal": {
       "label": "Pre-Signal",
-      "n": 17541,
+      "n": 17569,
       "win_rate_pct": 17.8,
-      "mean_return_pct": 0.292,
-      "median_return_pct": 0.349,
+      "mean_return_pct": 0.284,
+      "median_return_pct": 0.345,
       "vs_baseline_win_rate_pp": 0.1,
-      "vs_baseline_mean_return_pp": 0.053
+      "vs_baseline_mean_return_pp": 0.057
     },
     "best_buy": {
       "label": "Best Buy",
-      "n": 12656,
+      "n": 12665,
       "win_rate_pct": 17.9,
-      "mean_return_pct": 0.372,
-      "median_return_pct": 0.286,
+      "mean_return_pct": 0.37,
+      "median_return_pct": 0.284,
       "vs_baseline_win_rate_pp": 0.2,
-      "vs_baseline_mean_return_pp": 0.133
+      "vs_baseline_mean_return_pp": 0.143
     },
     "super_best_buy": {
       "label": "Super Best Buy",
-      "n": 3602,
+      "n": 3605,
       "win_rate_pct": 18.7,
-      "mean_return_pct": 0.302,
-      "median_return_pct": 0.265,
+      "mean_return_pct": 0.298,
+      "median_return_pct": 0.257,
       "vs_baseline_win_rate_pp": 1.0,
-      "vs_baseline_mean_return_pp": 0.063
+      "vs_baseline_mean_return_pp": 0.071
     },
     "super_best_buy_2": {
       "label": "Super Best Buy 2",
       "n": 2244,
       "win_rate_pct": 17.3,
-      "mean_return_pct": 0.34,
-      "median_return_pct": 0.197,
+      "mean_return_pct": 0.335,
+      "median_return_pct": 0.193,
       "vs_baseline_win_rate_pp": -0.4,
-      "vs_baseline_mean_return_pp": 0.101
+      "vs_baseline_mean_return_pp": 0.108
     }
   }
 }
