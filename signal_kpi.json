@@ -1,57 +1,57 @@
 {
-  "generato": "2026-11-28T15:55:56.523018",
+  "generato": "2026-12-05T16:03:36.542438",
   "horizon_days": 5,
   "success_target_pct": 3.0,
   "baseline": {
-    "n": 176131,
-    "win_rate_pct": 17.7,
-    "mean_return_pct": 0.227
+    "n": 176856,
+    "win_rate_pct": 17.9,
+    "mean_return_pct": 0.253
   },
   "segnali": {
     "rimbalzo": {
       "label": "Rimbalzo",
-      "n": 1022,
-      "win_rate_pct": 28.9,
-      "mean_return_pct": 0.773,
-      "median_return_pct": 1.065,
-      "vs_baseline_win_rate_pp": 11.2,
-      "vs_baseline_mean_return_pp": 0.546
+      "n": 1024,
+      "win_rate_pct": 29.0,
+      "mean_return_pct": 0.785,
+      "median_return_pct": 1.075,
+      "vs_baseline_win_rate_pp": 11.1,
+      "vs_baseline_mean_return_pp": 0.532
     },
     "pre_signal": {
       "label": "Pre-Signal",
-      "n": 17569,
-      "win_rate_pct": 17.8,
-      "mean_return_pct": 0.284,
-      "median_return_pct": 0.345,
-      "vs_baseline_win_rate_pp": 0.1,
-      "vs_baseline_mean_return_pp": 0.057
+      "n": 17767,
+      "win_rate_pct": 18.3,
+      "mean_return_pct": 0.346,
+      "median_return_pct": 0.37,
+      "vs_baseline_win_rate_pp": 0.4,
+      "vs_baseline_mean_return_pp": 0.093
     },
     "best_buy": {
       "label": "Best Buy",
-      "n": 12665,
+      "n": 12666,
       "win_rate_pct": 17.9,
-      "mean_return_pct": 0.37,
-      "median_return_pct": 0.284,
-      "vs_baseline_win_rate_pp": 0.2,
-      "vs_baseline_mean_return_pp": 0.143
+      "mean_return_pct": 0.371,
+      "median_return_pct": 0.285,
+      "vs_baseline_win_rate_pp": -0.0,
+      "vs_baseline_mean_return_pp": 0.118
     },
     "super_best_buy": {
       "label": "Super Best Buy",
       "n": 3605,
-      "win_rate_pct": 18.7,
-      "mean_return_pct": 0.298,
-      "median_return_pct": 0.257,
-      "vs_baseline_win_rate_pp": 1.0,
-      "vs_baseline_mean_return_pp": 0.071
+      "win_rate_pct": 18.8,
+      "mean_return_pct": 0.302,
+      "median_return_pct": 0.258,
+      "vs_baseline_win_rate_pp": 0.9,
+      "vs_baseline_mean_return_pp": 0.049
     },
     "super_best_buy_2": {
       "label": "Super Best Buy 2",
-      "n": 2244,
+      "n": 2243,
       "win_rate_pct": 17.3,
-      "mean_return_pct": 0.335,
-      "median_return_pct": 0.193,
-      "vs_baseline_win_rate_pp": -0.4,
-      "vs_baseline_mean_return_pp": 0.108
+      "mean_return_pct": 0.336,
+      "median_return_pct": 0.194,
+      "vs_baseline_win_rate_pp": -0.6,
+      "vs_baseline_mean_return_pp": 0.083
     }
   }
 }
