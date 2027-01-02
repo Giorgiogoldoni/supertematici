@@ -1,16 +1,16 @@
 {
-  "trained_at": "2026-12-26T13:56:05.340093",
+  "trained_at": "2027-01-02T14:13:50.386474",
   "horizon_days": 10,
-  "rows_train": 142128,
-  "rows_test": 35660,
+  "rows_train": 142562,
+  "rows_test": 35780,
   "test_period": [
-    "2025-12-19",
-    "2026-12-10"
+    "2025-12-29",
+    "2026-12-16"
   ],
-  "mae_test": 4.6703,
-  "mae_baseline_test": 4.6088,
-  "r2_test": -0.0147,
-  "ic_test": 0.0561,
+  "mae_test": 4.6296,
+  "mae_baseline_test": 4.5832,
+  "r2_test": -0.0156,
+  "ic_test": 0.056,
   "features": [
     "er",
     "volume_ratio",
